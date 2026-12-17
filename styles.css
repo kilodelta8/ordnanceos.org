@@ -128,22 +128,6 @@ button:focus-visible {
   background: rgba(255, 255, 255, 0.05);
 }
 
-.nav-soon {
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--signal);
-  background: rgba(229, 169, 59, 0.12);
-  padding: 0.12rem 0.42rem;
-  border-radius: 999px;
-  line-height: 1.25;
-}
-
-.nav-soon[hidden] {
-  display: none;
-}
-
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -465,18 +449,6 @@ button:focus-visible {
 
 .store-action {
   flex-shrink: 0;
-}
-
-.store-status-pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.7rem 1.25rem;
-  border-radius: var(--radius-sm);
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--signal);
-  background: rgba(229, 169, 59, 0.1);
-  border: 1px solid rgba(229, 169, 59, 0.28);
 }
 
 /* Footer */
