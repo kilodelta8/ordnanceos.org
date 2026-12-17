@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrdnanceOS — Off-Grid Computing &amp; Radio Ecosystem</title>
+  <meta
+    name="description"
+    content="OrdnanceOS is an offline-first Linux platform and open-source ecosystem of mesh relays, radio tools, and emergency communications software."
+  />
+  <link rel="icon" href="./assets/ordnance-icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#overview" aria-label="OrdnanceOS Home">
+        <img
+          src="./assets/ordnance-icon.svg"
+          alt=""
+          class="brand-icon"
+          width="32"
+          height="32"
+        />
+        <span class="brand-name">Ordnance<span>OS</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a class="nav-link" href="#overview">Overview</a>
+        <a class="nav-link" href="#ecosystem">Ecosystem</a>
+        <a class="nav-link nav-store-link" href="#store" data-store-nav>
+          <span>Store</span>
+          <span class="nav-soon" data-store-soon>Soon</span>
+        </a>
+        <a
+          class="nav-link nav-github"
+          href="https://github.com/kilodelta8"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="overview">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Preparedness · Survival · Comms</p>
+          <h1>Off-grid computing and radio tools built to work when the grid doesn&rsquo;t.</h1>
+          <p class="hero-lead">
+            OrdnanceOS brings together an offline-first Linux system, mesh messaging relays,
+            and open radio gear so everyday users and enthusiasts can stay connected anywhere.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ecosystem">Explore Tools</a>
+            <a
+              class="btn btn-secondary"
+              href="https://github.com/kilodelta8/OrdnanceOS"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="./assets/ordnanceos-hero.jpg"
+            alt="OrdnanceOS Emergency Communications Plan desktop reference showing P.A.C.E. strategy, amateur radio band plans, phonetic alphabet, and Morse code"
+            width="1600"
+            height="873"
+            fetchpriority="high"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section class="ecosystem" id="ecosystem">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">The Ecosystem</p>
+          <h2>Everything you need to communicate, learn, and operate off-grid.</h2>
+          <p class="section-lead">
+            Every tool in the OrdnanceOS family is open source and designed to work together
+            or stand on its own.
+          </p>
+        </header>
+
+        <div class="group-block">
+          <div class="group-heading">
+            <h3>Core &amp; Comms</h3>
+            <p>Offline operating system, multi-path messaging, mesh relays, and field knowledge.</p>
+          </div>
+
+          <div class="card-grid">
+            <article class="project-card">
+              <div class="card-media card-media--contain card-media--olive">
+                <img
+                  src="./assets/ordnance-logo.svg"
+                  alt="OrdnanceOS emblem"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>OrdnanceOS</h4>
+                <p>
+                  An offline-first Linux operating system built for emergency preparedness and
+                  power-cut resilience. Keeps maps, reference guides, and communications ready
+                  without the internet.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/OrdnanceOS/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/OrdnanceOS"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card-media card-media--contain card-media--comms">
+                <img
+                  src="./assets/ordnance-comms.jpg"
+                  alt="OrdnanceComms tactical router emblem"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>OrdnanceComms</h4>
+                <p>
+                  Keeps your messages moving across Wi-Fi, mesh radios, and HF links from one
+                  unified app. Automatically switches paths if your primary connection drops.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/OrdnanceComms/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/OrdnanceComms"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card-media card-media--cover">
+                <img
+                  src="./assets/ordnance-mesh.jpg"
+                  alt="OrdnanceMesh logo"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>OrdnanceMesh</h4>
+                <p>
+                  Bridges Meshtastic and MeshCore radio networks so different groups can talk
+                  to each other seamlessly. Pairs with portable relays and satellite backhaul
+                  for wide-area coverage.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/OrdnanceMesh/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/OrdnanceMesh"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card-media card-media--cover">
+                <img
+                  src="./assets/ordnance-box.jpg"
+                  alt="OrdnanceBox headless multi-mode mesh relay"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>OrdnanceBox</h4>
+                <p>
+                  Turns an inexpensive mini-computer or spare phone into a plug-and-play field
+                  relay in a weatherproof box. Power it on and bridge local mesh radios with
+                  zero complicated setup.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/OrdnanceBox/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/OrdnanceBox"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card-media card-media--contain card-media--olive">
+                <img
+                  src="./assets/ordnance-doctrine.png"
+                  alt="OrdnanceDoctrine offline knowledge library logo"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>OrdnanceDoctrine</h4>
+                <p>
+                  A searchable offline library of emergency preparedness, civil defense, and
+                  field reference manuals. Gives you instant answers when cell service and web
+                  search are gone.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/OrdnanceDoctrine/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/OrdnanceDoctrine"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="group-block">
+          <div class="group-heading">
+            <h3>Radio, CW &amp; Signal Tools</h3>
+            <p>Morse code software, USB radio interfaces, digital HF modems, SDRs, and satellite tracking.</p>
+          </div>
+
+          <div class="card-grid">
+            <article class="project-card">
+              <div class="card-media card-media--cover">
+                <img
+                  src="./assets/kilocw.jpg"
+                  alt="KiloCW live Morse code decoder and waterfall screenshot"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>KiloCW</h4>
+                <p>
+                  A fast, lightweight desktop app that decodes live Morse code from your radio
+                  and helps you log contacts effortlessly. Great for learning CW or operating
+                  cleanly in the field.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/KiloCW/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/KiloCW"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card-media card-media--cover">
+                <img
+                  src="./assets/kilokeyer.jpg"
+                  alt="KiloKeyer USB-C Morse keyer and radio audio interface diagram"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>KiloKeyer</h4>
+                <p>
+                  A single USB-C interface that connects your computer and Morse paddle safely
+                  to portable radios. Handles both clean keying and radio audio without hum or
+                  interference.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/kilokeyer/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/kilokeyer"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card-media card-media--cover">
+                <img
+                  src="./assets/aegis-hf.jpg"
+                  alt="AEGIS-HF ionospheric radio signal propagation graphic"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>AEGIS-HF</h4>
+                <p>
+                  A modern HF digital radio modem built to carry messages and lightweight text
+                  pages through noisy, weak-signal bands. Keeps long-distance radio links going
+                  when conditions get rough.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/aegis-hf/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/aegis-hf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card-media card-media--cover">
+                <img
+                  src="./assets/novus-hexa-sdr-ui.svg"
+                  alt="Novus Hexa-SDR transceiver display layout"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>Novus Hexa-SDR</h4>
+                <p>
+                  A beginner-friendly, 6-band 10-watt HF radio transceiver you can understand
+                  and build yourself. Includes a live color spectrum display, built-in Morse
+                  decoder, and USB-C radio control.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/Novus-Hexa-SDR/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/Novus-Hexa-SDR"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card-media card-media--contain card-media--dark">
+                <img
+                  src="./assets/startrack.jpg"
+                  alt="StarTrack Project satellite antenna rotator logo"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <h4>StarTrack</h4>
+                <p>
+                  A portable, tripod-mounted antenna rotator that tracks amateur satellites and
+                  the International Space Station as they pass overhead. Makes backyard
+                  satellite contacts simple and fun.
+                </p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-card-primary"
+                    href="https://kilodelta8.github.io/StarTrack/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit
+                  </a>
+                  <a
+                    class="btn btn-card-secondary"
+                    href="https://github.com/kilodelta8/StarTrack"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-section" id="store">
+      <div class="container">
+        <div class="store-banner" data-store-banner>
+          <div class="store-copy">
+            <p class="eyebrow" data-store-eyebrow>OrdnanceOS Gear</p>
+            <h2 data-store-title>Merch Store &mdash; Coming Soon</h2>
+            <p data-store-desc>
+              Official OrdnanceOS patches, apparel, stickers, and field-ready gear are in the
+              works to help support ongoing open-source development.
+            </p>
+          </div>
+          <div class="store-action" data-store-action>
+            <span class="store-status-pill" aria-live="polite">Coming Soon</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 OrdnanceOS</p>
+      <div class="footer-links">
+        <a
+          href="https://github.com/kilodelta8"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          github.com/kilodelta8
+        </a>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <a href="#store" data-store-footer>Store (Coming Soon)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
