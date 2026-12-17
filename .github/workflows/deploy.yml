@@ -2,10 +2,8 @@ name: Deploy OrdnanceOS Hub to GitHub Pages
 
 on:
   push:
-    branches:
-      - main
-    tags:
-      - "v*"
+    branches: ["main"]
+    tags: ["v*"]
   workflow_dispatch:
 
 permissions:
@@ -14,14 +12,11 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: "pages"
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -29,9 +24,10 @@ jobs:
 
       - name: Stage static site files
         run: |
+          rm -rf _site
           mkdir -p _site
           cp index.html styles.css app.js site.config.js CNAME _site/
-          cp -r assets _site/assets
+          if [ -d assets ]; then cp -r assets _site/; fi
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -39,7 +35,17 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: "_site"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for artifact indexing
+        run: sleep 10
 
       - name: Deploy to GitHub Pages
         id: deployment
